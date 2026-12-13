@@ -2,6 +2,7 @@
 title: "Lender Experiences and Mortgage Costs"
 date: 2023-01-01
 lastmod: 2023-01-01
+weight: 4
 author: "Sophia Mo"
 summary: "This paper explores how lenders’ past experiences with house price changes impact the mortgage rates they set, driven by their expectations of future price trends."
 ---

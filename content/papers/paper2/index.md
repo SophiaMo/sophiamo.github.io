@@ -2,6 +2,7 @@
 title: "Coworker Influence on Job Choice: Information, Connection, and Industry Switching"
 date: 2026-10-09
 lastmod: 2026-10-09
+weight: 2
 author: "Sophia Mo, Xinyue Lin, Armando Miano"
 summary: "Using a novel survey of U.S. workers and a calibrated sector-choice model, we show that coworkers shape industry mobility through two offsetting channels: better information about wages and greater perceived access to jobs in connected sectors."
 ---

@@ -2,6 +2,7 @@
 title: "Locked In or Set Free? Lucky Grants and the Direction of Inventive Search"
 date: 2026-11-14
 lastmod: 2026-11-14
+weight: 5
 author: "Sophia Mo, Jieying Zhang"
 summary: "Does an inventor's past success lock them in, or free them to explore new technology fields? Using patent examiner leniency as a source of luck, we estimate how an extra granted patent changes inventors' attempts to enter new fields and their successful entry."
 ---

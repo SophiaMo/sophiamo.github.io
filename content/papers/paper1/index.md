@@ -2,6 +2,7 @@
 title: "Does Mobility Beget Mobility? Coworker Networks and the Sectoral Reallocation of Labor"
 date: 2026-10-24
 lastmod: 2026-10-24
+weight: 1
 author: "Sophia Mo and Xinyue Lin"
 summary: "We study how coworker networks influence sectoral job-switching decisions, using German administrative data and causal identification strategies. A general equilibrium model shows that accounting for coworker networks raises the estimated welfare effect of COVID-induced productivity shocks."
 ---
